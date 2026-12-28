@@ -4,16 +4,16 @@ Homebrew tap for [`mailtrap-local`](https://github.com/mailtrap/mailtrap-local),
 
 ## Install
 
+`mailtrap-local` is in [homebrew-core](https://formulae.brew.sh/formula/mailtrap-local), so most people don't need this tap:
+
 ```sh
-brew tap mailtrap/local
 brew install mailtrap-local
 ```
 
-While the tap repo is private, point `brew tap` at the SSH URL so it picks up your GitHub credentials:
+Use this tap if you want a prebuilt binary on an Intel Mac or an older macOS version, where Homebrew would otherwise build from source. Install it by its full name, because the short name installs the homebrew-core version:
 
 ```sh
-brew tap mailtrap/local git@github.com:mailtrap/homebrew-local.git
-brew install mailtrap-local
+brew install mailtrap/local/mailtrap-local
 ```
 
 After install, run as a background service:
@@ -22,7 +22,13 @@ After install, run as a background service:
 brew services start mailtrap-local
 ```
 
+If you installed from this tap, use the full name here too: `brew services start mailtrap/local/mailtrap-local`.
+
 Then open <http://127.0.0.1:3550> for the inbox and point your app's SMTP client at `127.0.0.1:3535`.
+
+### Switching between homebrew-core and this tap
+
+Only one of the two can be installed at a time. To switch, first run `brew services stop mailtrap-local` if it runs as a service, then `brew uninstall mailtrap-local`. Your caught mail is kept.
 
 ## How this tap is updated
 
