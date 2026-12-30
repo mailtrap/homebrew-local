@@ -5,13 +5,13 @@
 class MailtrapLocal < Formula
   desc "Local email sandbox + catcher: SMTP + Web UI + JSON API in one binary"
   homepage "https://github.com/mailtrap/mailtrap-local"
-  version "0.5.1"
+  version "0.5.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/mailtrap/mailtrap-local/releases/download/v0.5.1/mailtrap-local_0.5.1_darwin_amd64.tar.gz"
-      sha256 "e03f26d4b1cee03dc7e2d0a232d22d8923a3cfe1572bc2d3b7a7e49ddc81b2bd"
+      url "https://github.com/mailtrap/mailtrap-local/releases/download/v0.5.2/mailtrap-local_0.5.2_darwin_amd64.tar.gz"
+      sha256 "e5bce41d328dccae47e8f9aa8e26425d40a2b1e70308865f0b04cfbe25a2a9c3"
 
       define_method(:install) do
         bin.install "mailtrap-local"
@@ -21,8 +21,8 @@ class MailtrapLocal < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/mailtrap/mailtrap-local/releases/download/v0.5.1/mailtrap-local_0.5.1_darwin_arm64.tar.gz"
-      sha256 "fed0c6060b272337d24958c50de634350cf938b2ed9a9e691301b59f2380f490"
+      url "https://github.com/mailtrap/mailtrap-local/releases/download/v0.5.2/mailtrap-local_0.5.2_darwin_arm64.tar.gz"
+      sha256 "989728c9820be7ea0c0b478ef2b55c0657af35926ddc6badaba8117edb527bf2"
 
       define_method(:install) do
         bin.install "mailtrap-local"
@@ -35,8 +35,8 @@ class MailtrapLocal < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mailtrap/mailtrap-local/releases/download/v0.5.1/mailtrap-local_0.5.1_linux_amd64.tar.gz"
-      sha256 "b01e5d915b6e4a53a469dbba3f1fd53b88b56c002c20efe011686b16e86fff9d"
+      url "https://github.com/mailtrap/mailtrap-local/releases/download/v0.5.2/mailtrap-local_0.5.2_linux_amd64.tar.gz"
+      sha256 "b9c2f57297b5e563a14a6f93f5f32c177ebaf3c2faafb98791375c8ed01b8e25"
       define_method(:install) do
         bin.install "mailtrap-local"
         # Sendmail-replacement symlink — same binary, dispatched on argv[0]
@@ -45,8 +45,8 @@ class MailtrapLocal < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mailtrap/mailtrap-local/releases/download/v0.5.1/mailtrap-local_0.5.1_linux_arm64.tar.gz"
-      sha256 "9e089ff04d089b359e4ea6d116665d67a6b469a46beefeddcb190a5bc48ad2a2"
+      url "https://github.com/mailtrap/mailtrap-local/releases/download/v0.5.2/mailtrap-local_0.5.2_linux_arm64.tar.gz"
+      sha256 "74deb53e0750eca5d57dc6f8909ad3531b4aa4f7fdfd6b8bd71b4e5f17b6fa49"
       define_method(:install) do
         bin.install "mailtrap-local"
         # Sendmail-replacement symlink — same binary, dispatched on argv[0]
